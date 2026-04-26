@@ -1,0 +1,30 @@
+.env
+!.env.example
+
+agent_instructions/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# uv / virtualenv
+.venv/
+
+# Streamlit — only ignore secrets, config.toml is fine to commit
+.streamlit/secrets.toml
+
+# Data / run artefacts (timestamped DB runs and extracted JSONL)
+data/sources.jsonl
+data/places.jsonl
+data/*.jsonl
+data/*.sqlite
+data/*.db
+
+# OS
+.DS_Store
+Thumbs.db
